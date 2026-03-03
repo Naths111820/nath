@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Robert Quinones Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader"><h1>Loading Portfolio...</h1></div>
+<div class="stars"></div>
+
+<nav class="nav">
+  <div><b>R.N.Q</b></div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button class="theme-btn" onclick="toggleTheme()">☀️</button>
+  </div>
+</nav>
+
+<section id="home" class="hero reveal">
+  <div>
+    <h1>Robert Nathaniel Quinones</h1>
+    <p class="role"><span id="typing"></span></p>
+    <p>Purok 6 Diatagon Lianga, Surigao Del Sur</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+  <img src="nat.jpg">
+</section>
+
+<section id="about" class="reveal">
+<h2>About Me</h2>
+<div class="about-box">
+<p>I am a passionate Computer Science student dedicated to learning and improving my technical skills.
+My goal is to become a professional web developer building responsive and user-friendly applications.</p>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div class="project-grid">
+
+<div class="project-card">
+<img src="web1.png" class="post"
+data-desc="Web Systems final project namo ni. Nakahimo mi ug functional system as a group requirement.">
+<div class="overlay">Web Systems</div>
+</div>
+
+<div class="project-card">
+<img src="ml1.png" class="post"
+data-desc="Machine learning project for academic demo. Nag-train mi ug simple prediction model.">
+<div class="overlay">Machine Learning</div>
+</div>
+
+<div class="project-card">
+<img src="4wdarmrobot.jpg" class="post"
+data-desc="Embedded final project namo ni. Group project where we built a robotic arm using microcontroller and sensors.">
+<div class="overlay">Embedded</div>
+</div>
+
+<div class="project-card">
+<img src="multi1.png" class="post"
+data-desc="Multimedia project showcasing video editing, graphics and presentation skills.">
+<div class="overlay">Multimedia</div>
+</div>
+
+<div class="project-card">
+<img src="tech1.png" class="post"
+data-desc="Technopreneur project namo. Nakahimo mi ug business concept with tech solution.">
+<div class="overlay">Technopreneur</div>
+</div>
+
+<div class="project-card">
+<img src="calculus 2.jpg" class="post"
+data-desc="Compilation ni sa ako outputs sa Calculus II including problem solving and activities.">
+<div class="overlay">Calculus 2</div>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<div class="contact-card">
+<p>Email: rquinones@ssct.edu.ph</p>
+<p>Phone: 09666676066</p>
+</div>
+</section>
+
+<footer>© 2026 Robert Nathaniel Quinones | Portfolio</footer>
+
+<!-- IMAGE VIEWER -->
+<div id="viewer" class="viewer">
+<span class="close">&times;</span>
+<img class="viewer-img" id="viewerImg">
+<p id="viewerDesc"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
